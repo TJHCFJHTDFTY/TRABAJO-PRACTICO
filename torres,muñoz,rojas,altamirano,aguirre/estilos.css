@@ -1,0 +1,272 @@
+/* ----- GENERAL ----- */
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to right, #1a0000, #330000);
+    margin: 0;
+    padding: 0;
+    color: #f2f2f2;
+}
+
+header {
+    background: #660000;
+    color: #f2f2f2;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 4px solid #990000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+    letter-spacing: 2px;
+    color: #ffcccc;
+}
+
+header p {
+    margin: 5px 0;
+    font-size: 1.1em;
+    color: #ff9999;
+}
+
+main {
+    padding: 20px;
+}
+
+/* ----- BOTÓN CAMBIO DE TEMA ----- */
+.tema-btn {
+    background: #444;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.tema-btn:hover {
+    transform: scale(1.05);
+}
+
+/* ----- INTRO ----- */
+.intro {
+    background: #260000;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    margin-bottom: 20px;
+    position: relative;
+    border: 2px solid #660000;
+}
+
+.texto-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#flecha {
+    cursor: pointer;
+    font-size: 1.5em;
+    margin-left: 10px;
+    transition: transform 0.3s;
+    color: #ff3333;
+}
+
+#flecha.girar {
+    transform: rotate(90deg);
+}
+
+#extraInfo {
+    margin-top: 15px;
+    font-style: italic;
+    color: #ffcccc;
+}
+
+/* ----- JUEGOS ----- */
+.juegos {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Estilo general botones */
+button {
+    background: #990000;
+    border: none;
+    color: #f2f2f2;
+    padding: 12px 18px;
+    font-size: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.2s, background 0.3s;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Juegos normales con hover */
+#menuJuegos button:hover {
+    background: #cc0000;
+    transform: scale(1.05);
+}
+
+/* Botón Juegos con estilo fijo */
+.juegos-btn {
+    background: #990000;
+    font-weight: bold;
+}
+
+.juegos-btn:hover {
+    background: #990000;
+    transform: none;
+}
+
+#menuJuegos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.oculto {
+    display: none;
+}
+
+.juego {
+    margin-top: 30px;
+    background: #1a0000;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+    border: 1px solid #660000;
+}
+
+/* ----- FOOTER ----- */
+footer {
+    background: #660000;
+    color: #ffcccc;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-top: 3px solid #990000;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* ---- GALERÍA DE IMÁGENES ---- */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.galeria img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #990000;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 0, 0, 0.6);
+}
+
+/* ====== TEMA CLARO ====== */
+body.claro {
+    background: linear-gradient(to right, #f8f8f8, #e0e0e0);
+    color: #222;
+}
+
+body.claro header {
+    background: #ddd;
+    color: #222;
+    border-bottom: 4px solid #bbb;
+}
+
+body.claro h1 {
+    color: #333;
+}
+
+body.claro header p {
+    color: #555;
+}
+
+body.claro footer {
+    background: #ddd;
+    color: #222;
+    border-top: 3px solid #bbb;
+}
+
+body.claro .intro,
+body.claro .juego {
+    background: #fff;
+    border: 2px solid #ccc;
+    color: #000;
+}
+
+body.claro button {
+    background: #666;
+    color: #fff;
+}
+
+body.claro button:hover {
+    background: #444;
+}
+
+body.claro .galeria img {
+    border: 3px solid #666;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+/* ----- BOTONES HEADER ----- */
+.botones-header {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* ----- FORMULARIO CONTACTO ----- */
+.contacto {
+    background: #260000;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 30px;
+    border: 2px solid #660000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.contacto h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contacto input,
+.contacto textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1em;
+}
+
+.contacto button {
+    align-self: center;
+    background: #990000;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.contacto button:hover {
+    background: #cc0000;
+}

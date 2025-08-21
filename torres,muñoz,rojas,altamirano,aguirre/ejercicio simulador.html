@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>El Matadero - Página Educativa</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="titulo">El Matadero</h1>
+      <p id="subtitulo">Obra de Esteban Echeverría</p>
+      <div class="botones-header">
+        <button id="toggleTema" class="tema-btn">☀️ Modo Claro</button>
+        <button id="toggleIdioma" class="tema-btn">🌐 English</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2 id="sobreObra">Sobre la obra</h2>
+        <div class="texto-info">
+          <p id="descripcion">
+            "El Matadero" es un cuento de Esteban Echeverría considerado una de
+            las primeras obras de la literatura argentina que combina lo
+            político, social y literario.
+          </p>
+          <span id="flecha">▶</span>
+        </div>
+        <div id="extraInfo" class="oculto"></div>
+      </section>
+
+      <section class="juegos">
+        <button id="btnJuegos" class="juegos-btn">🎮 Juegos</button>
+        <div id="menuJuegos" class="oculto">
+          <button id="btnTest" onclick="iniciarTest()">
+            📝 Test sobre El Matadero
+          </button>
+          <button id="btnVerbos" onclick="iniciarVerbos()">
+            🔤 Identificar el Verbo
+          </button>
+          <button id="btnImagenes" onclick="iniciarImagenes()">
+            🖼️ Imágenes
+          </button>
+        </div>
+      </section>
+
+      <section id="juego" class="juego">
+        <!-- Aquí se cargarán dinámicamente los juegos o imágenes -->
+      </section>
+
+      <!-- FORMULARIO DE CONTACTO -->
+      <section class="contacto">
+        <h2 id="contactoTitulo">Formulario de Contacto</h2>
+        <form id="formContacto">
+          <label for="nombre" id="labelNombre">Nombre:</label>
+          <input type="text" id="nombre" required />
+
+          <label for="email" id="labelEmail">Correo electrónico:</label>
+          <input type="email" id="email" required />
+
+          <label for="mensaje" id="labelMensaje">Mensaje:</label>
+          <textarea id="mensaje" rows="4" required></textarea>
+
+          <button type="submit" id="btnEnviar">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p id="footerTexto">Proyecto educativo - Lengua y Literatura</p>
+    </footer>
+
+    <script src="GDF.JS"></script>
+  </body>
+</html>
